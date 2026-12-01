@@ -1,8 +1,7 @@
 class Stack:
     """
     LIFO
-    linear data structure
-    (abstract data type)
+    abstract data type
     """
 
     def __init__(self):
@@ -26,13 +25,3 @@ class Stack:
 
     def size(self):
         return len(self.items)
-
-
-stack = Stack()
-stack.push("Sajith")
-stack.push("lakira")
-print(stack.size())
-print(stack.peek())
-print(stack.pop())
-print(stack.peek())
-print(stack.size())
