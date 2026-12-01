@@ -1,0 +1,38 @@
+class Stack:
+    """
+    LIFO
+    linear data structure
+    (abstract data type)
+    """
+
+    def __init__(self):
+        self.items = []
+
+    def is_empty(self):
+        return not self.items
+
+    def push(self, item):
+        self.items.append(item)
+
+    def pop(self):
+        if not self.is_empty():
+            return self.items.pop()
+        raise IndexError("Cannot pop from an empty stack")
+
+    def peek(self):
+        if not self.is_empty():
+            return self.items[-1]
+        raise IndexError("Cannot peek at an empty stack")
+
+    def size(self):
+        return len(self.items)
+
+
+stack = Stack()
+stack.push("Sajith")
+stack.push("lakira")
+print(stack.size())
+print(stack.peek())
+print(stack.pop())
+print(stack.peek())
+print(stack.size())
