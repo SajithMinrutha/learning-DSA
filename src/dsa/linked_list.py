@@ -65,19 +65,17 @@ class LinkedList:
             current = current.next
 
 
-# Testing
-my_list = LinkedList()
+def main():
+    my_list = LinkedList()
+    my_list.insert_at_end(10)
+    my_list.insert_at_end(20)
+    my_list.insert_at_end(30)
+    my_list.insert_at_beginning(5)
+    my_list.display()
+    print(my_list.search(20))
+    my_list.delete(20)
+    my_list.display()
 
-my_list.insert_at_end(10)
-my_list.insert_at_end(20)
-my_list.insert_at_end(30)
 
-my_list.insert_at_beginning(5)
-
-my_list.display()
-
-print(my_list.search(20))
-
-my_list.delete(20)
-
-my_list.display()
+if __name__ == "__main__":
+    main()
